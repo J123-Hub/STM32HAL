@@ -1,0 +1,39 @@
+# STM32 Build artifacts
+MDK-ARM/*.o
+MDK-ARM/*.d
+MDK-ARM/*.axf
+MDK-ARM/*.hex
+MDK-ARM/*.bin
+MDK-ARM/*.map
+MDK-ARM/*.lst
+MDK-ARM/*.htm
+MDK-ARM/*.lnp
+MDK-ARM/*.sct
+MDK-ARM/*.dep
+MDK-ARM/*.crf
+MDK-ARM/*.d
+MDK-ARM/*.o
+MDK-ARM/*.opt
+MDK-ARM/*.buildcfg
+MDK-ARM/*.list
+MDK-ARM/*.obj
+
+# STM32CubeMX local config (if any)
+*.ioc.bak
+
+# IDE
+.vscode/settings.json
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Keil specific
+*.uvguix.*
+*.uvoptx.*
+*.uvproj.*
+*.uvprojx.*
